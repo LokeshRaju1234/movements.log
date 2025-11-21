@@ -1,0 +1,10 @@
+OrderID001 - Laptop - 2 units
+OrderID002 - Mobile - 1 unit
+OrderID003 - Headphones - 3 units
+OrderID004 - Keyboard - 5 units
+OrderID005 - Mouse - 4 units
+OrderID006 - Monitor - 2 units
+OrderID007 - USB Cable - 10 units
+OrderID008 - Speakers - 1 unit
+OrderID009 - Tablet - 3 units
+OrderID010 - Charger - 7 units
